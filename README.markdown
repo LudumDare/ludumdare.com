@@ -8,7 +8,7 @@ These are the sources for Ludum Dare's informational website at `ludumdare.com`.
 
 The website is run by [Mike](https://github.com/mikekasprzak) and the team at [Interactive Snacks](https://github.com/InteractiveSnacks). Contributions are welcome and encouraged.
 
-`ludumdare.com` is powered by the [Zola](https://www.getzola.org) static website generator. See the editors guide (TODO) to get started.
+`ludumdare.com` is powered by the [Zola](https://www.getzola.org) static website generator. See the [editors guide](editors-guide.markdown) to get started.
 
 
 # IMPORTANT!
@@ -22,4 +22,4 @@ If you have a question for the FAQ, [open an issue](https://github.com/LudumDare
 
 If you have an answer for the FAQ, fork the repository, [following the instructions](content/resources/README.markdown#how-to-add-articles), and submit a pull request.
 
-We would also recommend checking out the editors guide (TODO).
+We would also recommend checking out the [editors guide](editors-guide.markdown).
