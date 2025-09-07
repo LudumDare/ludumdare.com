@@ -1,7 +1,7 @@
 # Rules
 These are the rules for Ludum Dare events.
 
-We have a second document ["Best Practices"](../best-practices/) that compliments the rules with our recommendations and general advice.
+We have a second document ["Best Practices"](../guides/best-practices/) that compliments the rules with our recommendations and general advice.
 
 ---
 

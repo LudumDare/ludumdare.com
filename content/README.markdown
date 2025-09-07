@@ -9,7 +9,7 @@ As a contributor, you're probably most interested in the resources section. Thes
 
 * [Resources](resources) - the root
   * [Rules](resources/rules) - The Rules for Ludum Dare events
-  * [Best Practices](resources/best-practices) - Non-rule recommendations for participants
+  * [Best Practices](resources/guides/best-practices) - Non-rule recommendations for participants
   * [Questions](resources/questions) - Frequently asked questions
   * [Topics](resources/topics) - Knowledge base topics
 

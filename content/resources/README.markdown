@@ -2,7 +2,7 @@
 Resources collects articles that are useful to participants of Ludum Dare. This section is broken down into the following subsections. 
 
 * [Rules](rules) - The Rules for Ludum Dare events
-* [Best Practices](best-practices) - Non-rule recommendations for participants
+* [Best Practices](guides/best-practices) - Non-rule recommendations for participants
 * Knowledge Base
   * [Questions](questions) - Frequently asked questions
   * [Topics](topics) - Encyclopedia of topics raised by questions, other topics, the Rules, and Best Practices
