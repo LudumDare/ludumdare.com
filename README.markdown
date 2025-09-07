@@ -3,7 +3,7 @@ These are the sources for Ludum Dare's informational website at `ludumdare.com`.
 
 * The `ludumdare.com` homepage
 * [The Rules](https://github.com/InteractiveSnacks/ludumdare.com/tree/master/content/resources/rules) for Ludum Dare events
-* Our [Best Practices](https://github.com/InteractiveSnacks/ludumdare.com/tree/master/content/resources/best-practices) guide
+* Our [Best Practices](https://github.com/InteractiveSnacks/ludumdare.com/tree/master/content/resources/guides/best-practices) guide
 * [Frequently Asked Questions](https://github.com/InteractiveSnacks/ludumdare.com/tree/master/content/resources/questions) and knowledge base [Topics](https://github.com/InteractiveSnacks/ludumdare.com/tree/master/content/resources/topics)
 
 The website is run by [Mike](https://github.com/mikekasprzak) and the team at [Interactive Snacks](https://github.com/InteractiveSnacks). Contributions are welcome and encouraged.
@@ -20,6 +20,6 @@ Looking to explore? Start in the [/content](content/) folder.
 
 If you have a question for the FAQ, [open an issue](https://github.com/LudumDare/ludumdare.com/issues) on GitHub.
 
-If you have an answer for the FAQ, fork the repository, [following the instructions](https://github.com/InteractiveSnacks/ludumdare.com/tree/master/content/resources/faq), and submit a pull request.
+If you have an answer for the FAQ, fork the repository, [following the instructions](content/resources/README.markdown#how-to-add-articles), and submit a pull request.
 
 We would also recommend checking out the editors guide (TODO).
